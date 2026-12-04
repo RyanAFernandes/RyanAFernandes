@@ -8,8 +8,6 @@
   One of my dreams is to become a skilled developer, capable of turning ideas into reality, expressing my creativity through code, and contributing to meaningful projects.
   <br><br>
   Currently exploring <b>SQLite</b> and expanding my knowledge of backend development.
-  <br><br>
-  I'm currently at a <b>B2 level in English</b>, and improving every day!
 </p>
 
 
