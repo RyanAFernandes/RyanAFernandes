@@ -12,6 +12,7 @@
   I'm currently at a <b>B2 level in English</b>, and improving every day!
 </p>
 
+
 <h2 align="center">📈 My stack - In building process...</h2>
 
 <p align="center">
@@ -29,17 +30,31 @@
   <img alt="Linux Mint" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-plain-wordmark.svg" />
 </p>
 
-
 <!--
-STEREGG
+Easter egg
 
 Personal Projects stack
 
 Gnome JavaScript & C#
 
 Shell Toolkit (ST) & Clutter
-
 -->
+
+<h2 align="center">🌐 Languages</h2>
+
+<p align="center">
+  <b>Native 🇧🇷 Português</b>
+  <br>
+  Minha língua nativa é português, pois sou brasileiro. Sou capaz de compartilhar minhas ideias e soluções com clareza.
+  <br><br>
+  <b>B2 🇺🇸 English</b>
+  <br>
+  I have a B2 (advanced) level of English, and I am able to express myself spontaneously and share my imagination with clarity.
+  <br><br>
+  <b>A1 🇩🇪 Deutsch</b>
+  <br>
+  Ich bin ein Deutsch-A1-Lerner.
+</p>
 
 <h2 align="center">My GitHub profile stats</h2>
 
@@ -53,8 +68,3 @@ Shell Toolkit (ST) & Clutter
     </td>
   </tr>
 </table>
-
-<h2 align="center">🌐 Languages</h2>
-
-<p align="center">
-  <b>Native</b> 🇧🇷 Português - Minha lingua nativa é português, pois sou brasileiro. Sou capaz de compartilhar minhas
