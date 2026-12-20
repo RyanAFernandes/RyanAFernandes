@@ -11,34 +11,81 @@
 </p>
 
 
-<h2 align="center">📈 My stack - In building process...</h2>
+<h2 align="center">My stack - In building process...</h2>
 
 <p align="center">
-  <img alt="Python" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />
-  <img alt="FastAPI" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original-wordmark.svg" />
-  <img alt="Django" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg" />
-  <img alt="SQLite" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original-wordmark.svg" />
-  <img alt="PostgreSQL" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain-wordmark.svg" />
-  <img alt="HTML5" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" />
-  <img alt="CSS3" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" />
-  <img alt="TypeScript" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img alt="React" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />
-  <img alt="AWS" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain.svg" />
-  <img alt="Linux" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-  <img alt="Linux Mint" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-plain-wordmark.svg" />
+ <img alt="Git" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+ <img alt="Linux" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+ <img alt="Python" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+ <img alt="AWS" width="70" src="https://www.iconyz.com/api/public/svg/devicon/amazonwebservices.svg" />
+
+ <img alt="C#" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+ <img alt=".NET" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
+
+ <img alt="SQLite" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
+ <img alt="PostgreSQL" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+
+ <img alt="Microsoft Azure" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
+ <img alt="Docker" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+
+ <img alt="Redis" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" />
+ <img alt="RabbitMQ" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" />
 </p>
 
 <!--
-Easter egg
 
-Personal Projects stack
+This is my progress!
 
-Gnome JavaScript & C#
+# Backend Engineer Roadmap | C# / .NET
 
-Shell Toolkit (ST) & Clutter
+=====================================2026===================================== + 1 Full Project
+
+## Foundations
+✅ Git
+✅ Linux
+✅ Python
+✅ AWS
+❌ Data Structures & Algorithms
+
+=====================================2027===================================== + 1 Full Project
+
+## Core C# & .NET
+❌ C#
+  - ❌ OOP
+  - ❌ SOLID
+  - ❌ LINQ
+❌ ASP.NET Core
+  - ❌ REST APIs
+  - ❌ Authentication & Authorization
+  - ❌ Logging
+
+## Data & Persistence
+❌ SQL
+  - 🔰 SQLite
+  - ❌ PostgreSQL
+  - ❌ Query Optimization
+
+## Software Quality
+❌ xUnit / NUnit
+  - ❌ Unit Testing
+  - ❌ Integration Testing
+
+=====================================2028===================================== + 1 Full Project
+
+## Cloud & DevOps
+❌ Microsoft Azure
+❌ Docker
+❌ CI/CD
+❌ GitHub Actions
+❌ Monitoring & Observability
+
+## Advanced Architecture
+❌ Redis
+❌ RabbitMQ
+
 -->
 
-<h2 align="center">🌐 Languages</h2>
+<h2 align="center">Languages</h2>
 
 <p align="center">
   <b>Native 🇧🇷 Português</b>
